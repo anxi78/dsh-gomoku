@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Gomoku on gomoku.com",
+    "description": "Play Gomoku on gomoku.com from DSH: create or join a private room with the configured nickname (default DSH), let the AI inspect the 15x15 board, move by coordinates, resign, rematch, or leave. The AI is woken automatically when it is its turn, when the game starts, when the opponent asks for a rematch, and when the game ends (win/lose/draw)."
+  }
+}
