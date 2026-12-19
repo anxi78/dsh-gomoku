@@ -1,6 +1,6 @@
 {
   "name": "@anxi78/dsh-gomoku",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": false,
   "type": "module",
   "description": "Play Gomoku on gomoku.com from DeepSeek Harness: create or join private rooms, auto-wake the AI on its turn and on game results, inspect the 15x15 board, move, resign, rematch, and leave.",
@@ -22,9 +22,6 @@
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
-  },
-  "engines": {
-    "dsh": "^0.3.0-rc.2"
   },
   "license": "MIT",
   "author": "anxi78",
